@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #ffe6f0;
+  text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #ff99cc;
+  padding: 15px;
+}
+
+nav a {
+  margin: 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #ffe6f0;
+}
+
+/* Header */
+header {
+  padding: 20px;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+}
+
+/* Sections */
+section {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Images */
+img {
+  width: 280px;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #ff99cc;
+  padding: 10px;
+  color: white;
+  margin-top: 20px;
+}
